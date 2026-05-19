@@ -12,4 +12,4 @@ Ecco l'elenco della Classi Speciali, richiedono un certo numero di livelli in de
 - [Lanciere](https://github.com/Never28/Accademia-2.0/wiki/Lanciere): classe speciale per Cavaliere dei Draghi Purpurei
 - [Maestro dello Stile dell'Ubriaco](https://github.com/Never28/Accademia-2.0/wiki/Maestro-dello-Stile-dell'Ubriaco): classe speciale per Monaco
 - [Sapiente Elementale](https://github.com/Never28/Accademia-2.0/wiki/Sapiente-Elementale): classe speciale per Stregone
-- [Signore della Natura](https://github.com/Never28/Accademia-2.0/wiki/Signore-della-Natura): classe speciale per Druid
+- [Signore della Natura](https://github.com/Never28/Accademia-2.0/wiki/Signore-della-Natura): classe speciale per Druido
