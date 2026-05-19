@@ -1,0 +1,1 @@
+Ecco l'elenco della Classi Speciali, richiedono un certo numero di livelli in determinate classi e dove richiesto l'avere determinati Talenti o Abilità.
