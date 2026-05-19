@@ -1,0 +1,1 @@
+<StartAction>Integrità del Corpo</Start>: Cura Livello da Monaco *3 + Abilità Guarire *3
