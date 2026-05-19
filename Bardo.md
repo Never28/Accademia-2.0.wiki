@@ -1,4 +1,4 @@
-Con l'aumentare dei livelli da bardo si ottengono nuove canzoni bardiche, la loro Classe di Difficoltà è data da 10 + Modificatore di Carisma per 2.
+Con l'aumentare dei livelli da bardo si ottengono nuove canzoni bardiche, la loro Classe di Difficoltà è data da 10 + Modificatore di Carisma * 2 e hanno una durata di Modificatore di Carisma * 2 Round.
 
 - <StartAction>Ninnananna (Livello 1)</Start>: Fa addormentare i nemici, costa 1 utilizzo di canzone bardica.
 
