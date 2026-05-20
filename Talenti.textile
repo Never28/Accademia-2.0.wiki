@@ -1,0 +1,5 @@
+<StartAction>Scacciare</Start>
+Se l'allineamento è Buono: TS o morte.
+Se l'allineamento è Neutrale: Danni
+Se l'allineamento è Malvagio: TS o dominazione.
+Lo scacciare è potenziato dai livelli in chierico / paladino e dai gradi in persuadere.
