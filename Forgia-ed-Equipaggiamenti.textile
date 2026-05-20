@@ -1,0 +1,593 @@
+
+<table>
+  <tr>
+    <th>Set</th>
+    <th>Zona</th>
+    <th>Livello</th>
+    <th>Classe</th>
+    <th>Equip</th>
+    <th>Ingredienti</th>
+    <th>Statistiche</th>
+  </tr>
+  <tr>
+    <td rowspan="3">Carne e Morte</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Ladro</td>
+    <td>Anello Destro</td>
+    <td>- 6 Ossa di Ratto Crudele
+- 2 Cuore di Zombie
+- 2 Fascia di Mummia
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Skill Bonus: Craft Trap +1
+Skill Bonus: Disable Trap +1
+Skill Bonus: Hide +1
+Skill Bonus: Listen +1
+Skill Bonus: Move Silently +1
+Skill Bonus: Open Lock +1
+Skill Bonus: Parry +1
+Skill Bonus: Pick Pocket +1
+Skill Bonus: Search +1
+Skill Bonus: Set Trap +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td>Anello Sinistro</td>
+    <td>- 4 Manto di Ratto Crudele
+- 2 Essenze Allip
+- 2 Spirito d'Ombra
+- 2000 Monete d'Oro</td>
+    <td>Ability Bonus: Constitution +1
+Skill Bonus: Craft Trap +1
+Skill Bonus: Disable Trap +1
+Skill Bonus: Hide +1
+Skill Bonus: Listen +1
+Skill Bonus: Move Silently +1
+Skill Bonus: Open Lock +1
+Skill Bonus: Parry +1
+Skill Bonus: Pick Pocket +1
+Skill Bonus: Search +1
+Skill Bonus: Set Trap +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td>Elmo</td>
+    <td>- 1 Dente di Ratto
+- 4 Ciuffo di Pelo di Ratto
+- 4 Pelle di Animale
+- 2000 Monete d'Oro</td>
+    <td>Immunity: Damage Type: Fire 25% Immunity Bonus
+Skill Bonus: Craft Trap +1
+Skill Bonus: Disable Trap +1
+Skill Bonus: Hide +1
+Skill Bonus: Listen +1
+Skill Bonus: Move Silently +1
+Skill Bonus: Open Lock +1
+Skill Bonus: Parry +1
+Skill Bonus: Pick Pocket +1
+Skill Bonus: Search +1
+Skill Bonus: Set Trap +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Furia Pelleverde</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Barbaro</td>
+    <td>Anello Destro</td>
+    <td>- 6 Ossa di Orco
+- 6 Ossa di Goblin
+- 4 Pelle di Orco
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Skill Bonus: Discipline +1
+Skill Bonus: Intimidate +1
+Skill Bonus: Listen +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td>Anello Sinistro</td>
+    <td>- 6 Ossa di Orco
+- 6 Ossa di Goblin
+- 4 Pelle di Goblin
+- 2000 Monete d'Oro</td>
+    <td>Ability Bonus: Constitution +1
+Skill Bonus: Discipline +1
+Skill Bonus: Intimidate +1
+Skill Bonus: Listen +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td>Elmo</td>
+    <td>- 3 Teschio di Orco
+- 3 Teschio di Goblin
+- 3 Ossa di Orco
+- 3 Ossa di Goblin
+- 2000 Monete d'Oro</td>
+    <td>Immunity: Damage Type: Fire 25% Immunity Bonus
+Skill Bonus: Discipline +1
+Skill Bonus: Intimidate +1
+Skill Bonus: Listen +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Skarsnik</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Monaco</td>
+    <td>Mantello</td>
+    <td>- 6 Ossa Goblin
+- 6 Gioielli di Skarsnik
+- 2000 Monete d'Oro</td>
+    <td>Immunity: Damage Type: Cold 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Tumble +1</td>
+  </tr>
+  <tr>
+    <td>Bracciali</td>
+    <td>- 4 Pelle Goblin
+- 4 Pezzi di Armatura di Skarsnik
+- 2000 Monete d'Oro</td>
+    <td>Immunity: Damage Type: Negative Energy 25% Immunity Bonus
+Immunity: Damage Type: Positive Energy 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1</td>
+  </tr>
+  <tr>
+    <td>Stivali</td>
+    <td>- 4 Teschio Goblin
+- 1 Teschio di Skarsnik
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Immunity: Damage Type: Divine 25% Immunity Bonus
+Immunity: Damage Type: Magical 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Uruk</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Barbaro</td>
+    <td>Cintura</td>
+    <td>- 6 Ossa Orco
+- 6 Pelle di Uruk
+- 2000 Monete d'Oro</td>
+    <td>Immunity: Damage Type: Electrical 25% Immunity Bonus
+Skill Bonus: Discipline +1
+Skill Bonus: Intimidate +1
+Skill Bonus: Listen +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td>Amuleto</td>
+    <td>- 4 Pelle di Orco
+- 4 Pezzi di Armatura di Uruk
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Immunity: Damage Type: Acid 25% Immunity Bonus
+Immunity: Damage Type: Sonic 25% Immunity Bonus
+Skill Bonus: Discipline +1
+Skill Bonus: Intimidate +1
+Skill Bonus: Listen +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td>Armatura Pesante</td>
+    <td>- 4 Teschio Orco
+- 1 Scalpo di Uruk
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Immunity: Damage Type: Bludgeoning 25% Immunity Bonus
+Immunity: Damage Type: Piercing 25% Immunity Bonus
+Immunity: Damage Type: Slashing 25% Immunity Bonus
+Skill Bonus: Discipline +1
+Skill Bonus: Intimidate +1
+Skill Bonus: Listen +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Ossa Maledette</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Guerriero</td>
+    <td>Cintura</td>
+    <td>- 6 Ossa di Non Morto
+- 4 Ossa di Guerriero
+- 6 Pezzo di Armatura di Settra
+- 2000 Monete d'Oro</td>
+    <td>Immunity: Damage Type: Electrical 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Parry +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td>Amuleto</td>
+    <td>- 6 Ossa di Non Morto
+- 4 Ossa di Sacerdote
+- 4 Pezzo di Elmo di Settra
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Immunity: Damage Type: Acid 25% Immunity Bonus
+Immunity: Damage Type: Sonic 5% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Parry +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td>Armatura Pesante</td>
+    <td>- 6 Ossa di Non Morto
+- 4 Ossa di Mago
+- 1 Teschio di Settra
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Immunity: Damage Type: Bludgeoning 25% Immunity Bonus
+Immunity: Damage Type: Piercing 25% Immunity Bonus
+Immunity: Damage Type: Slashing 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Parry +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Lucertola Mutante</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Bardo</td>
+    <td>Anello Destro</td>
+    <td>- 6 Pelle di Mutaforma
+- 6 Pelle di Lizard
+- 2 Artigli di Lizard
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Bonus Spell Slot of Level: Bard Level 0
+Bonus Spell Slot of Level: Bard Level 1
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1
+Skill Bonus: Lore +1
+Skill Bonus: Perform +1</td>
+  </tr>
+  <tr>
+    <td>Anello Sinistro</td>
+    <td>- 6 Pelle di Mutaforma
+- 4 Cuore di Mutaforma
+- 2000 Monete d'Oro</td>
+    <td>Ability Bonus: Constitution +1
+Bonus Spell Slot of Level: Bard Level 0
+Bonus Spell Slot of Level: Bard Level 1
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1
+Skill Bonus: Lore +1
+Skill Bonus: Perform +1</td>
+  </tr>
+  <tr>
+    <td>Elmo</td>
+    <td>- 6 Pelle di Lizard
+- 4 Gioielli di Sciamano Lizard
+- 4 Teschio di Lizard
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Bard Level 0
+Bonus Spell Slot of Level: Bard Level 1
+Immunity: Damage Type: Fire 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1
+Skill Bonus: Lore +1
+Skill Bonus: Perform +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Polimorfismo</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Chierico</td>
+    <td>Mantello</td>
+    <td>- 6 Ossa di Gothor
+- 6 Pelli di Mutaforma
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Cleric Level 0
+Bonus Spell Slot of Level: Cleric Level 1
+Bonus Spell Slot of Level: Cleric Level 2
+Immunity: Damage Type: Cold 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Heal +1
+Skill Bonus: Lore +1
+Skill Bonus: Persuade +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Bracciali</td>
+    <td>- 1 Cuore di Gothor
+- 6 Pelli di Mutaforma
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Cleric Level 0
+Bonus Spell Slot of Level: Cleric Level 1
+Bonus Spell Slot of Level: Cleric Level 2
+Immunity: Damage Type: Negative Energy 25% Immunity Bonus
+Immunity: Damage Type: Positive Energy 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Heal +1
+Skill Bonus: Lore +1
+Skill Bonus: Persuade +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Stivali</td>
+    <td>- 4 Ossa di Gothor
+- 4 Cuore di Mutaforma
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Bonus Spell Slot of Level: Cleric Level 0
+Bonus Spell Slot of Level: Cleric Level 1
+Bonus Spell Slot of Level: Cleric Level 2
+Immunity: Damage Type: Divine 25% Immunity Bonus
+Immunity: Damage Type: Magical 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Heal +1
+Skill Bonus: Lore +1
+Skill Bonus: Persuade +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Axin</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Mago</td>
+    <td>Cintura</td>
+    <td>- 1 Pezzi di Armatura di Crusher
+- 2 Pezzi di Bastone di Truraw
+- 3 Pezzi di Tunica di Axin
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Wizard Level 0
+Bonus Spell Slot of Level: Wizard Level 1
+Bonus Spell Slot of Level: Wizard Level 2
+Immunity: Damage Type: Electrical 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Lore +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Amuleto</td>
+    <td>- 3 Ossa di Crusher
+- 1 Talismano Truraw
+- 2 Frammento di Anello di Axin
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Bonus Spell Slot of Level: Wizard Level 0
+Bonus Spell Slot of Level: Wizard Level 1
+Bonus Spell Slot of Level: Wizard Level 2
+Immunity: Damage Type: Acid 25% Immunity Bonus
+Immunity: Damage Type: Sonic 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Lore +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Veste</td>
+    <td>- 2 Pezzi di Elmo di Crusher
+- 3 Artigli di Truraw
+- 1 Teschio di Axin
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Immunity: Damage Type: Bludgeoning 25% Immunity Bonus
+Immunity: Damage Type: Piercing 25% Immunity Bonus
+Immunity: Damage Type: Slashing 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Parry +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Forza Sciamanica</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Stregone</td>
+    <td>Mantello</td>
+    <td>- 6 Pelle Bugbear
+- 4 Scalpo Bugbear
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Sorcerer Level 0
+Bonus Spell Slot of Level: Sorcerer Level 1
+Bonus Spell Slot of Level: Sorcerer Level 2
+Immunity: Damage Type: Cold 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Lore +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Bracciali</td>
+    <td>- 4 Sangue Selvatico
+- 4 Teschio Bugbear
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Sorcerer Level 0
+Bonus Spell Slot of Level: Sorcerer Level 1
+Bonus Spell Slot of Level: Sorcerer Level 2
+Immunity: Damage Type: Negative Energy 25% Immunity Bonus
+Immunity: Damage Type: Positive Energy 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Lore +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Stivali</td>
+    <td>- 6 Pelle Selvatica
+- 4 Talismano Bugbear
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Bonus Spell Slot of Level: Sorcerer Level 0
+Bonus Spell Slot of Level: Sorcerer Level 1
+Bonus Spell Slot of Level: Sorcerer Level 2
+Immunity: Damage Type: Divine 25% Immunity Bonus
+Immunity: Damage Type: Magical 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Lore +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Grom</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Druido</td>
+    <td>Cintura</td>
+    <td>- 6 Ossa di Grom
+- 1 Teschio di Aztarok
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Druid Level 0
+Bonus Spell Slot of Level: Druid Level 1
+Bonus Spell Slot of Level: Druid Level 2
+Immunity: Damage Type: Electrical 25% Immunity Bonus
+Skill Bonus: Animal Empathy +1
+Skill Bonus: Concentration +1
+Skill Bonus: Heal +1
+Skill Bonus: Lore +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Amuleto</td>
+    <td>- 4 Artigli di Grom
+- 4 Guanto di Aztarok
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Bonus Spell Slot of Level: Druid Level 0
+Bonus Spell Slot of Level: Druid Level 1
+Bonus Spell Slot of Level: Druid Level 2
+Immunity: Damage Type: Acid 25% Immunity Bonus
+Immunity: Damage Type: Sonic 25% Immunity Bonus
+Skill Bonus: Animal Empathy +1
+Skill Bonus: Concentration +1
+Skill Bonus: Heal +1
+Skill Bonus: Lore +1
+Skill Bonus: Spellcraft +1</td>
+  </tr>
+  <tr>
+    <td>Armatura Media</td>
+    <td>- 1 Occhio di Grom
+- 6 Pelle di Aztarok
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Immunity: Damage Type: Bludgeoning 25% Immunity Bonus
+Immunity: Damage Type: Piercing 25% Immunity Bonus
+Immunity: Damage Type: Slashing 25% Immunity Bonus
+Skill Bonus: Discipline +1
+Skill Bonus: Intimidate +1
+Skill Bonus: Listen +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Kiki-Jiki</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Paladino</td>
+    <td>Mantello</td>
+    <td>- 4 Osso Gigante Goblin
+- 6 Pelle Kiki-Jiki
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Paladin Level 1
+Immunity: Damage Type: Cold 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Persuade +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td>Bracciali</td>
+    <td>- 6 Pelle Gigante Goblin
+- 4 Ossa Kiki-Jiki
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Paladin Level 1
+Immunity: Damage Type: Negative Energy 25% Immunity Bonus
+Immunity: Damage Type: Positive Energy 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Persuade +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td>Stivali</td>
+    <td>- 6 Pelle Gigante Goblin
+- 1 Scalpo di Kiki-Jiki
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Bonus Spell Slot of Level: Paladin Level 1
+Immunity: Damage Type: Divine 25% Immunity Bonus
+Immunity: Damage Type: Magical 25% Immunity Bonus
+Skill Bonus: Concentration +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Persuade +1
+Skill Bonus: Taunt +1</td>
+  </tr>
+  <tr>
+    <td rowspan="3">Sek'Kuar</td>
+    <td rowspan="3">Candlekeep</td>
+    <td rowspan="3">6</td>
+    <td rowspan="3">Ranger</td>
+    <td>Anello Destro</td>
+    <td>- 4 Osso Gigante Orco
+- 6 Pelle Sek'Kuar
+- 2000 Monete d'Oro</td>
+    <td>AC Bonus +2
+Bonus Spell Slot of Level: Ranger Level 1
+Skill Bonus: Animal Empathy +1
+Skill Bonus: Concentration +1
+Skill Bonus: Craft Trap +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1
+Skill Bonus: Lore +1
+Skill Bonus: Search +1
+Skill Bonus: Set Trap +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td>Anello Sinistro</td>
+    <td>- 6 Pelle Gigante Orco
+- 4 Ossa Sek'Kuar
+- 2000 Monete d'Oro</td>
+    <td>Ability Bonus: Constitution +1
+Bonus Spell Slot of Level: Ranger Level 1
+Skill Bonus: Animal Empathy +1
+Skill Bonus: Concentration +1
+Skill Bonus: Craft Trap +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1
+Skill Bonus: Lore +1
+Skill Bonus: Search +1
+Skill Bonus: Set Trap +1
+Skill Bonus: Spot +1</td>
+  </tr>
+  <tr>
+    <td>Elmo</td>
+    <td>- 6 Pelle Gigante Orco
+- 1 Scalpo di Sek'Kuar
+- 2000 Monete d'Oro</td>
+    <td>Bonus Spell Slot of Level: Ranger Level 1
+Immunity: Damage Type: Fire 25% Immunity Bonus
+Skill Bonus: Animal Empathy +1
+Skill Bonus: Concentration +1
+Skill Bonus: Craft Trap +1
+Skill Bonus: Discipline +1
+Skill Bonus: Heal +1
+Skill Bonus: Listen +1
+Skill Bonus: Lore +1
+Skill Bonus: Search +1
+Skill Bonus: Set Trap +1
+Skill Bonus: Spot +1</td>
+  </tr>
+</table>
