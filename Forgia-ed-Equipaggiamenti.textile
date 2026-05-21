@@ -243,6 +243,200 @@
 
 <table>
   <tr>
+    <th>Livello</th>
+    <th>AC Bonus</th>
+    <th>Ability Bonus</th>
+    <th>Skill Bonus</th>
+    <th>Immunity Damage</th>
+    <th>Immunity Damage (Shield)</th>
+    <th>Saving Throw Bonus (Combattente)</th>
+    <th>Saving Throw Bonus (Incantatore)</th>
+    <th>Regeneration (Combattente)</th>
+    <th>Regeneration (Incantatore)</th>
+    <th>Bonus Spell Slot</th>
+    <th>Bonus Spell Slot (Bardo)</th>
+    <th>Bonus Spell Slot (Paladino/Ranger)</th>
+    <th>Haste</th>
+    <th>Enhancement Bonus (Weapon)</th>
+    <th>Damage Bonus (Weapon)</th>
+    <th>Keen (Weapon)</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>1</td>
+    <td>0</td>
+    <td>1</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>0/1</td>
+    <td>0</td>
+    <td>-</td>
+    <td>-</td>
+    <td>1</td>
+    <td>1</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>2</td>
+    <td>0</td>
+    <td>1</td>
+    <td>5%</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>0/1/2</td>
+    <td>0/1</td>
+    <td>-</td>
+    <td>-</td>
+    <td>2</td>
+    <td>1d2</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td>3</td>
+    <td>1</td>
+    <td>2</td>
+    <td>5%</td>
+    <td>5%</td>
+    <td>1</td>
+    <td>-</td>
+    <td>1</td>
+    <td>-</td>
+    <td>0/1/2/3</td>
+    <td>0/1/2</td>
+    <td>1</td>
+    <td>X</td>
+    <td>3</td>
+    <td>1d4</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>3</td>
+    <td>1</td>
+    <td>2</td>
+    <td>10%</td>
+    <td>5%</td>
+    <td>1</td>
+    <td>-</td>
+    <td>1</td>
+    <td>-</td>
+    <td>0/1/2/3/4</td>
+    <td>0/1/2/3</td>
+    <td>1/2</td>
+    <td>X</td>
+    <td>4</td>
+    <td>1d6</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>21</td>
+    <td>4</td>
+    <td>2</td>
+    <td>3</td>
+    <td>10%</td>
+    <td>5%</td>
+    <td>2</td>
+    <td>1</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0/1/2/3/4/5</td>
+    <td>0/1/2/3</td>
+    <td>1/2</td>
+    <td>X</td>
+    <td>5</td>
+    <td>1d8</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>26</td>
+    <td>5</td>
+    <td>2</td>
+    <td>3</td>
+    <td>15%</td>
+    <td>10%</td>
+    <td>2</td>
+    <td>1</td>
+    <td>2</td>
+    <td>1</td>
+    <td>0/1/2/3/4/5/6</td>
+    <td>0/1/2/3/4</td>
+    <td>1/2/3</td>
+    <td>X</td>
+    <td>6</td>
+    <td>2d4</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>31</td>
+    <td>5</td>
+    <td>3</td>
+    <td>4</td>
+    <td>15%</td>
+    <td>10%</td>
+    <td>3</td>
+    <td>2</td>
+    <td>3</td>
+    <td>2</td>
+    <td>0/1/2/3/4/5/6/7</td>
+    <td>0/1/2/3/4</td>
+    <td>1/2/3</td>
+    <td>X</td>
+    <td>7</td>
+    <td>1d10</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>36</td>
+    <td>6</td>
+    <td>3</td>
+    <td>4</td>
+    <td>20%</td>
+    <td>10%</td>
+    <td>3</td>
+    <td>2</td>
+    <td>3</td>
+    <td>2</td>
+    <td>0/1/2/3/4/5/6/7/8</td>
+    <td>0/1/2/3/4/5</td>
+    <td>1/2/3/4</td>
+    <td>X</td>
+    <td>8</td>
+    <td>1d12</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>40</td>
+    <td>7</td>
+    <td>4</td>
+    <td>5</td>
+    <td>25%</td>
+    <td>15%</td>
+    <td>4</td>
+    <td>2</td>
+    <td>4</td>
+    <td>2</td>
+    <td>0/1/2/3/4/5/6/7/8/9</td>
+    <td>0/1/2/3/4/5/6</td>
+    <td>1/2/3/4</td>
+    <td>X</td>
+    <td>10</td>
+    <td>1d20</td>
+    <td>X</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
     <th>Set</th>
     <th>Zona</th>
     <th>Livello</th>
