@@ -1,3 +1,245 @@
+<table>
+  <tr>
+    <th>Equipaggiamento</th>
+    <th>AC Bonus</th>
+    <th>Skill Bonus</th>
+    <th>Saving Throw Bonus</th>
+    <th>Ability Bonus: Strenght/Dexterity</th>
+    <th>Ability Bonus: Constitution/Wisdom</th>
+    <th>Ability Bonus: Intelligence/Charisma</th>
+    <th>Immunity Damage Type: Fire</th>
+    <th>Immunity Damage Type: Cold</th>
+    <th>Immunity Damage Type: Electrical</th>
+    <th>Immunity Damage Type: Acid</th>
+    <th>Immunity Damage Type: Sonic</th>
+    <th>Immunity Damage Type: Magical</th>
+    <th>Immunity Damage Type: Divine</th>
+    <th>Immunity Damage Type: Positive Energy</th>
+    <th>Immunity Damage Type: Negative Energy</th>
+    <th>Immunity Damage Type: Bludgeoning</th>
+    <th>Immunity Damage Type: Piercing</th>
+    <th>Immunity Damage Type: Slashing</th>
+    <th>Haste</th>
+    <th>Regeneration</th>
+    <th>Bonus Spell Slot</th>
+  </tr>
+  <tr>
+    <td>Armatura</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Elmo</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Cintura</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Stivali</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Bracciali</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Mantello</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Amuleto</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Anello Destro</td>
+    <td>X</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+  <tr>
+    <td>Anello Sinistro</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>X</td>
+    <td>X</td>
+    <td>X</td>
+  </tr>
+</table>
 
 <table>
   <tr>
