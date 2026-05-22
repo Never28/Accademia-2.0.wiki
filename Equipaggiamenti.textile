@@ -1,3 +1,5 @@
+Gli equipaggiamenti forniscono caratteristiche e abilità a seconda della loro tipologia come riportato nella tabella sottostante
+
 <table>
   <tr>
     <th>Equipaggiamento</th>
@@ -265,6 +267,8 @@
   </tr>
 </table>
 
+I valori di tali abilità aumentano con l'aumentare dei livelli dell'equipaggiamento come riportato nella tabella sottostante
+
 <table>
   <tr>
     <th>Livello</th>
@@ -458,6 +462,7 @@
   </tr>
 </table>
 
+Di seguito la lista di tutti i set forgiabili, i componenti richiesti e le loro caratteristiche
 
 <table>
   <tr>
