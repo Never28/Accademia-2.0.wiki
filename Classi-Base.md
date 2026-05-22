@@ -1,0 +1,13 @@
+Ecco l'elenco delle classi base a cui sono state apportate modifiche ai talenti e abilità
+* [Arciere Arcano](https://github.com/Never28/Accademia-2.0/wiki/Arciere-Arcano)
+* [Barbaro](https://github.com/Never28/Accademia-2.0/wiki/Barbaro)
+* [Bardo](https://github.com/Never28/Accademia-2.0/wiki/Bardo)
+* [Cavaliere dei Draghi Purpurei](https://github.com/Never28/Accademia-2.0/wiki/Cavaliere-dei-Draghi-Purpurei)
+* [Campione di Torm](https://github.com/Never28/Accademia-2.0/wiki/Campione-di-Torm)
+* [Discepolo del Drago Rosso](https://github.com/Never28/Accademia-2.0/wiki/Discepolo-del-Drago-Rosso)
+* [Esploratore Arpista](https://github.com/Never28/Accademia-2.0/wiki/Esploratore-Arpista)
+* [Guardia Nera](https://github.com/Never28/Accademia-2.0/wiki/Guardia-Nera)
+* [Monaco](https://github.com/Never28/Accademia-2.0/wiki/Monaco)
+* [Ombra Danzante](https://github.com/Never28/Accademia-2.0/wiki/Ombra-Danzante)
+* [Paladino](https://github.com/Never28/Accademia-2.0/wiki/Paladino)
+* [Signore Pallido](https://github.com/Never28/Accademia-2.0/wiki/Signore-Pallido)
