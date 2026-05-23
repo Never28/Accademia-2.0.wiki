@@ -1,0 +1,391 @@
+Molte degli incantesimi sono stati ribilanciati per avere durata e danni consistenti per tipo di effetto:
+* Ogni area ad effetto persistente dura 60 secondi ed è lanciabile ogni 60 secondi
+* La maggior parte degli effetti di aumento/riduzione caratteristiche incrementano di potenza ogni 4 livello dell'incantatore
+* I danni di un incantesimo sono calcolati nel seguente modo:
+** I trucchetti infliggono 1 danno per livello dell'incantatore
+** Gli incantesimi di I livello infliggono 1d3 danni per livello dell'incantatore
+** Gli incantesimi di II livello infliggono 1d4 danni per livello dell'incantatore
+** Gli incantesimi dal III al IX livello infliggono 2d(livello incantesimo) danni per livello dell'incantatore
+** Se un incantesimo è ad area o colpisce bersagli multipli, ha una penalità ai danni del -X%
+** Se un incantesimo è ad area persistente o infligge danni continuati nel tempo, ha una penalità ai danni del -X%
+** Se un incantesimo ha un tiro salvezza per dimezzare i danni, ha una penalità ai danni del -X%
+** Se un incantesimo non ha tiro salvezza per prevenire i danni, ha una penalità ai danni del -X%
+** Se un incantesimo ha effetti aggiuntivi, ha una penalità ai danni del -X%
+
+<table>
+  <tr>
+    <th>Livello</th>
+    <th>Classe</th>
+    <th>Nome</th>
+    <th>Descrizione</th>
+  </tr>
+  <tr>
+    <td>0</td><td>Mago/Stregone</td><td>Resistenza</td><td>+1 ogni 8 Livelli di Incantatore ai Tiri Salvezza</td>
+  </tr>
+  <tr>
+    <td>0</td><td>Mago/Stregone</td><td>Raggio di Gelo</td><td>1 ogni Livello di Incantatore di Danni da Freddo</td>
+  </tr>
+  <tr>
+    <td>0</td><td>Mago/Stregone</td><td>Spruzzo Acido</td><td>1 ogni Livello di Incantatore di Danni da Acido</td>
+  </tr>
+  <tr>
+    <td>0</td><td>Mago/Stregone</td><td>Scossa Elettrica</td><td>1 ogni Livello di Incantatore di Danni da Elettrico</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Unto</td><td>Lanciabile solo una volta ogni 60 secondi, Durata 60</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Armatura Magica</td><td>Bonus di +1 alla Classe di Armatura, se il Livello di Incantatore è maggiore di 20 il Bonus è di +2</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Spaventare</td><td>Spaventa un Bersaglio senza più limite di Dadi Vita</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Identificare</td><td>Bonus di +1 ogni 2 Livelli di Incantatore sulle Conoscenze</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Protezione dall'Allineamento</td><td>Bonus di +1 alla Classe di Armatura contro l'Allineamento, se il Livello di Incantatore è maggiore di 20 il Bonus è di +2</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Contrastare Elementi</td><td>Riduce 3 Danni per Elemento per ogni 8 Livelli di Incantatore fino a un massimo di 5 per ogni 8 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Sonno</td><td>Tiro Salvezza sulla Volontà o si è affetti da Sonno</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Arma Magica</td><td>+1 ogni 8 Livelli di Incantatore di Danni Perforanti</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Evoca Mostri 1</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Dardo di Ghiaccio</td><td>1d3 ogni Livello di Incantatore  di Danni da Freddo</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Missile Magico</td><td>il 65% di (1d3 ogni Livello di Incantatore) di Danni da Magico</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Raggio di Energia Negativa</td><td>1d3 ogni Livello di Incantatore di Danni Negativi</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Lama Persistente di Shelgarn</td><td>Lama Persistente di Shelgarn</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Mani Brucianti</td><td>75% di (1d3 ogni Livello di Incantatore) di Danni da Fuoco</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Spruzzo Colorato</td><td>Tolta limitazione ai Dadi Vita</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Colpo Accurato</td><td>+1 al Tiro per Colpire ogni 8 Livelli da Incantatore</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Coraggio</td><td>+1 Bonus ai Tiri Salvezza contro il Veleno ogni 5 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Scudo</td><td>Bonus di +1 alla Classe di Armatura, se il Livello di Incantatore è maggiore di 20 il Bonus è di +2</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Raggio di Indebolimento</td><td>1d2 di Forza Diminuita ogni 2 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>1</td><td>Mago/Stregone</td><td>Botto di Horizukaul</td><td>1d3 ogni Livello di Incantatore di Danni Elettrici</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Vigore</td><td>Bonus di 1d4 alla Costituzione</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Grazia Felina</td><td>Bonus di 1d4 alla Destrezza</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Forza Straordinaria</td><td>Bonus di 1d4 alla Forza</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Saggezza del Gufo</td><td>Bonus di 1d4 alla Saggezza</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Astuzia della Volpe</td><td>Bonus di 1d4 all' Intelligenza</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Splendore dell'Aquila</td><td>Bonus di 1d4 al Carisma</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Evoca Mostri 2</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Invisibilità</td><td>Bonus di +1 ogni 4 Livelli alle abilità Nascondersi e Muoversi Silenziosamente</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Vedere Invisibilità</td><td>Bonus di +1 ogni 4 Livelli alle abilità di Osservare e Ascoltare</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Corno di Ferro di Balagarn</td><td>1d20 + Carisma contro 1d20 + Forza dell'Avversario o cade</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Volto Fantasma</td><td>5% di Occultamento ogni 8 Livelli di Incantatore e Assorbe le Magie di 1 Livello</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Ossa di Pietra</td><td>Bonus di +1 alla Classe Armatura di un Non-Morto ogni 8 Livelli da Incantatore</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Ragnatela</td><td>Usabille solo una volta ogni 60 secondi, Durata 60 secondi</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Combustione</td><td>30% di (1d4 ogni Livello di Incantatore) di Danno da Fuoco</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Arma Infiammata</td><td>1 Danno ogni 4 livelli di Incantatore di Danno di Fuoco</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Corazza Mortale</td><td>Scudo da 1 Danno ogni Livello di Incantatore di tipo Negativo</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Scarica Elettrica di Gedlee</td><td>75% di (1d8 ogni Livello di Incantatore + Livello di Incantatore*2)  Elettrico</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Freccia Acida di Melf</td><td>30% di (1d4 ogni Livello di Incantatore) di Danno Acido</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Evoca Mostri 3</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Chiaroveggenza/Chiaroudenza</td><td>Bonus di +1 ogni 4 Livelli di Incantatore ad Ascoltare e Osservare</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Distorsione</td><td>5% Occultamento ogni 4 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Arma Magica Superiore</td><td>+1 ogni 4 Livelli di Incantatore di Danni del Magici</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Cerchio Magico Contro Allineamento</td><td>Resistenza agli Incantesimi pari a 10 più Livello di Incantatore contro le Magie dell'Allineamento scelto</td>
+  </tr>
+  <tr>
+    <td>2</td><td>Mago/Stregone</td><td>Sfera di Invisibilità</td><td>Bonus di +1 ogni 4 Livelli alle abilità Nascondersi e Muoversi Silenziosamente</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Palla di Fuoco</td><td>75% di (2d3 ogni Livello di Incantatore) di Danni da Fuoco</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Freccia Infuocata</td><td>2d3 ogni Livello di Incantatore di Danni da Fuoco</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Fulmine</td><td>75% di (2d3 ogni Livello di Incantatore) di Danni Elettrici</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Sfera Scintillante</td><td>75% di (2d3 ogni Livello di Incantatore) di Danni Sonici</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Esplosione di Energia Negativa</td><td>75% di (2d3 ogni Livello di Incantatore) di Danni Negativi</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Fiotto Acido di Mestil</td><td>75% di (2d3 ogni Livello di Incantatore) di Danni Acidi</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Tocco Vampirico</td><td>30% di (2d3 ogni Livello di Incantatore) di Danno Negativo cura in base al danno, Nessun Tiro Salvezza</td>
+  </tr>
+  <tr>
+    <td>3</td><td>Mago/Stregone</td><td>Nube Maleodorante</td><td>Usabile solo una volta ogni 60 secondi, Dura 60 Secondi</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Tempesta di Dardi di Isaac Inferiore</td><td>65% di (2d4 ogni Livello di Incantatore) di Danni Magici</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Invisibilità Migliorata</td><td>5% di Occultamento ogni 8 Livelli di Incantatore, 1 Bonus alle prove di Nascondersi e Muoversi Silenziosamente ogni 4 Livelli</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Scudo Elementale</td><td>Scudo da 1 Danno ogni Livello di Incantatore di tipo Fuoco, Resistenza Fuoco 100%, Immunità Diminuita Freddo 100%</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Allucinazione Mortale</td><td>Tiro Salvezza sulla Tempra e Volontà o Morte se no 30% di (1d8 ogni Livello di Incantatore + Livello di Incantatore*4) di Danni Magici</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Tentacoli Neri di Evard</td><td>20% di (2d4 ogni Livello di Incantatore) di Danni Magici e TS o Paralisi, Castabile una Volta ogni 60 Secondi, Dura 60 secondi</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Tempesta di Ghiaccio</td><td>40% di (2d4 ogni Livello di Incantatore) di Danni da Freddo, Nessun Tiro Salvezza</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Pelle di Pietra</td><td>Riduce 20 Danni Fisici fino a un massimo di 2 danni per ogni Livello di Incantatore</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Metamorfosi</td><td>L'incantatore può assumere le sembianze delle creature scelte al momento della magia ma non guadagna eventuali abilità</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Muro di Fuoco</td><td>65% di (2d4 ogni Livello di Incantatore) da Fuoco, Castabile una volta ogni 60 Secondi, Dura 60 Secondi</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Evoca Mostri 4</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Maledizione</td><td>Riduce tutte le caratteristiche dell'avversario di 3 Punti ogni 10 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Contagio</td><td>Rallentamento del 99% e diminuzione di 3 per ogni 10 Livelli da Incantatore alla Destrezza e alla Forza</td>
+  </tr>
+  <tr>
+    <td>4</td><td>Mago/Stregone</td><td>Ombra di un Evocazione Minore</td><td>Ombra</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Regressione Mentale</td><td>Risucchia 1d4 di Intelligenza ogni 4 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Scudo Acido di Mestil</td><td>Scudo da 1 Danno ogni Livello di Incantatore di tipo Acido</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Nebbia Mentale</td><td>Tiro Salvezza o Malus di 1 ogni 2 Livelli di Incantatore alla Volontà, Lanciabile una Volta ogni 60 Secondi, Dura 60 Secondi</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Ombra di un Evocazione Superiore</td><td>Ombra</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Mano Interposta di Bigby</td><td>-1 al Tiro per Colpire ogni 4 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Nube Mortale</td><td>Tiro Salvezza sulla Tempra o Morte, se no 65% di (2d5 ogni Livello di Incantatore) di Danno Acido, Durata 60 Secondi, Castabile ogni 60 Secondi</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Assorbitore Energetico</td><td>Riduce 3 Danni per Elemento per ogni 8 Livelli di Incantatore fino a un massimo di 20 per ogni 8 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Evoca Mostri 5</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Animare i Morti</td><td>Zombie</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Alleato Planare Inferiore</td><td>Male -> Rakshasa / Buono -> Ghaele / Neutrale -> Slaad Verde, Contro Esterni CD o stordimento</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Fulmine Globulare</td><td>75% di (2d5 ogni Livello di Incantatore) di Danno da Elettrico</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Cono di Freddo</td><td>75% di (2d5 ogni Livello di Incantatore) di Danni da Freddo</td>
+  </tr>
+  <tr>
+    <td>5</td><td>Mago/Stregone</td><td>Marchio di Fuoco</td><td>75% di (2d5 ogni Livello di Incantatore) di Danno da Fuoco</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Mano Possente di Bigby</td><td>1d20 + Carisma contro 1d20 + Forza dell'Avversario o Stordito</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Morte ai Non Morti</td><td>1d2 di Dadi Vita di Non Morti per Livello di Incantatore devo superare il Tiro Salvezza o Morire</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Visione del Vero</td><td>+1 ogni due Livelli da Incantatore a Osservare e Ascoltare</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Trasformazione di Tenser</td><td>L'incantatore può assumere le sembianze di un Cavaliere del Fato</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Alleato Planare Inferiore</td><td>Male -> Fey'ri / Buono -> Arconte Tromba / Neutrale -> Slaad Grigio, Contro Esterni CD o stordimento</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Evoca Mostri 6</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Nebbia Acida</td><td>20% di (2d6 ogni Livello di Incantatore) da Acido più Rallentamento, Lanciabile 1 Volta ogni 60 Secondi, Dura 60 Secondi</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Catena di Fulmini</td><td>65% di (2d6 ogni Livello di Incantatore) di Danni Elettrici</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Cerchio di Morte</td><td>Uccide 1d4 di Dadi Vita per Livello di Incantatore</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Tempesta di Dardi di Isaac Superiore</td><td>65% di (2d6 ogni Livello di Incantatore) di Danni Magici</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Volto Etereo</td><td>5% di Occultamento ogni 8 Livelli più Riduzione 20/(Livello Incantatore/5)</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Conoscenza delle Leggende</td><td>+10 alle prove di Conoscenza, ogni 2 Livelli di Incantatore si aggiunge un +1</td>
+  </tr>
+  <tr>
+    <td>6</td><td>Mago/Stregone</td><td>Ombre</td><td>Ombra</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Evoca Mostri 7</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Protezione dagli Incantesimi</td><td>Bonus di 1 ai Tiri Salvezza contro magie ogni 4 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Mano Stringente di Bigby</td><td>1d20 + Carisma + Livello Incantatore contro 1d20 + Forza dell'Avversario + Dado Vita o Paralisi</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Scudo d'Ombra</td><td>Bonus di +1 alla Classe di Armatura, se il Livello di Incantatore è maggiore di 20 il Bonus è di +2, Immunità alla Necromanzia, alla Morte e ai Danni Negativi</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Parola del Potere Stordire</td><td>Stordisce il Bersaglio con almeno un Dado Vita in meno dell'Incantatore</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Dito della Morte</td><td>Morte, 30% di (2d7 ogni Livello di Incantatore) di Danni Negativi se supera il Tiro Salvezza sulla Tempra</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Spada di Mordenkainen</td><td>Spada di Mordenkainen</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Raggio Prismatico</td><td>75% di (2d7 ogni Livello di Incantatore) di Danno Elementale oppure Morte o Paralisi</td>
+  </tr>
+  <tr>
+    <td>7</td><td>Mago/Stregone</td><td>Palla di Fuoco Ritardata</td><td>75% di (2d7 ogni Livello di Incantatore) di Danno da Fuoco, Castabile una Volta ogni 60 Secondi, Dura 60 Secondi</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Evoca Mostri 8</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Pugno Serrato di Bigby</td><td>30% di (2d8 ogni Livello di Incantatore) di tipo Contundente</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Orrido Avvizzimento</td><td>75% di (2d8 ogni Livello di Incantatore) di tipo Magico</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Nube Incendiaria</td><td>65% di (2d8 ogni Livello di Incantatore), Lanciabile ogni 60 Secondi, Dura 60 Secondi</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Creare Non Morti</td><td>Vampiro</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Premonizione</td><td>Riduce 40 Danni Fisici fino a un massimo di 4 Danni per ogni Livello di Incantatore</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Santuario Superiore</td><td>Aggiunto Tiro Salvezza come nel Santuario Normale</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Bastone Nero</td><td>Se l'oggetto Bersaglio è un Bastone questo acquisisce gli effetti di un Vendicatore Sacro</td>
+  </tr>
+  <tr>
+    <td>8</td><td>Mago/Stregone</td><td>Alleato Planare Superiore</td><td>Scudo</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Evoca Mostri 9</td><td>Vedi sezione Evocazioni e Dominazioni</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Lama Nera del Disastro</td><td>Lama Nera del Disastro</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Mano Stritolante di Bigby</td><td></td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Portale</td><td>Infernale</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Sciame di Meteore</td><td>75% di (2d9 ogni Livello di Incantatore) di Fuoco</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Trasformazione</td><td>L'incantatore può assumere le sembianze delle creature scelte al momento della magia ma non guadagna eventuali abilità</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Risucchia Energia</td><td>Risucchia 1 Livello ogni 4 Livelli di Incantatore</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Fermare il Tempo</td><td>Lanciabile solo una volta ogni 5 minuti</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Fatale</td><td>Tiro Salvezza su Tempra e Volontà o Morte, se no 20% di (2d9 ogni Livello di Incantatore) di Danni Magici</td>
+  </tr>
+  <tr>
+    <td>9</td><td>Mago/Stregone</td><td>Parola del Potere Uccidere</td><td>Uccide il Bersaglio con almeno un Dado Vita in meno dell'Incantatore, usabile solo una volta ogni 5 minuti</td>
+  </tr>
+</table>
