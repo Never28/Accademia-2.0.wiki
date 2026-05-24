@@ -35,6 +35,7 @@
 
 
 [Classi di Difficolta delle Magie](https://github.com/Never28/Accademia-2.0/wiki/Classi-di-Difficolta-delle-Magie)<br>
+[Divinità](https://github.com/Never28/Accademia-2.0/wiki/Divinita)<br>
 [Equipaggiamenti](https://github.com/Never28/Accademia-2.0/wiki/Equipaggiamenti)<br>
 [Evocazioni e Dominazioni](https://github.com/Never28/Accademia-2.0/wiki/Evocazioni-e-Dominazioni)<br>
 [Incantesimi](https://github.com/Never28/Accademia-2.0/wiki/Incantesimi)<br>
